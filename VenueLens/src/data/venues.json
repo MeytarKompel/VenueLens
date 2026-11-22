@@ -1,4 +1,3 @@
-
 [
   {
     "id": 1,
@@ -7,9 +6,15 @@
     "type": "Meeting Room",
     "capacity": 6,
     "pricePerHour": 80,
-    "amenities": ["WiFi", "Projector", "Whiteboard"],
+    "amenities": [
+      "WiFi",
+      "Projector",
+      "Whiteboard"
+    ],
     "accessible": true,
-    "image": "/images/venues/focus-room.jpg"
+    "rating": 4.8,
+    "image": "/images/venues/focus-room.jpg",
+    "description": "A welcoming meeting room in Tel Aviv, suitable for focused work and collaboration."
   },
   {
     "id": 2,
@@ -18,9 +23,15 @@
     "type": "Study Room",
     "capacity": 12,
     "pricePerHour": 120,
-    "amenities": ["WiFi", "Whiteboard", "Air Conditioning"],
+    "amenities": [
+      "WiFi",
+      "Whiteboard",
+      "Air Conditioning"
+    ],
     "accessible": false,
-    "image": "/images/venues/study-hub.jpg"
+    "rating": 4.6,
+    "image": "/images/venues/study-hub.jpg",
+    "description": "A welcoming study room in Netanya, suitable for focused work and collaboration."
   },
   {
     "id": 3,
@@ -29,8 +40,133 @@
     "type": "Coworking Space",
     "capacity": 20,
     "pricePerHour": 150,
-    "amenities": ["WiFi", "Coffee", "Parking", "Projector"],
+    "amenities": [
+      "WiFi",
+      "Coffee",
+      "Parking"
+    ],
     "accessible": true,
-    "image": "/images/venues/workspace-studio.jpg"
+    "rating": 4.7,
+    "image": "/images/venues/workspace-studio.jpg",
+    "description": "A welcoming coworking space in Herzliya, suitable for focused work and collaboration."
+  },
+  {
+    "id": 4,
+    "name": "The Meeting Loft",
+    "city": "Ramat Gan",
+    "type": "Meeting Room",
+    "capacity": 8,
+    "pricePerHour": 110,
+    "amenities": [
+      "WiFi",
+      "Projector",
+      "Air Conditioning"
+    ],
+    "accessible": true,
+    "rating": 4.9,
+    "image": "/images/venues/meeting-loft.jpg",
+    "description": "A welcoming meeting room in Ramat Gan, suitable for focused work and collaboration."
+  },
+  {
+    "id": 5,
+    "name": "Quiet Workspace",
+    "city": "Petah Tikva",
+    "type": "Private Workspace",
+    "capacity": 2,
+    "pricePerHour": 60,
+    "amenities": [
+      "WiFi",
+      "Quiet Area",
+      "Power Outlets"
+    ],
+    "accessible": true,
+    "rating": 4.5,
+    "image": "/images/venues/quiet-workspace.jpg",
+    "description": "A welcoming private workspace in Petah Tikva, suitable for focused work and collaboration."
+  },
+  {
+    "id": 6,
+    "name": "Creative Corner",
+    "city": "Haifa",
+    "type": "Coworking Space",
+    "capacity": 14,
+    "pricePerHour": 140,
+    "amenities": [
+      "WiFi",
+      "Whiteboard",
+      "Coffee"
+    ],
+    "accessible": false,
+    "rating": 4.7,
+    "image": "/images/venues/creative-corner.jpg",
+    "description": "A welcoming coworking space in Haifa, suitable for focused work and collaboration."
+  },
+  {
+    "id": 7,
+    "name": "Workshop Hall",
+    "city": "Rehovot",
+    "type": "Meeting Room",
+    "capacity": 24,
+    "pricePerHour": 190,
+    "amenities": [
+      "WiFi",
+      "Projector",
+      "Whiteboard"
+    ],
+    "accessible": true,
+    "rating": 4.6,
+    "image": "/images/venues/workshop-hall.jpg",
+    "description": "A welcoming meeting room in Rehovot, suitable for focused work and collaboration."
+  },
+  {
+    "id": 8,
+    "name": "Rooftop Lounge",
+    "city": "Tel Aviv",
+    "type": "Coworking Space",
+    "capacity": 16,
+    "pricePerHour": 170,
+    "amenities": [
+      "WiFi",
+      "Coffee",
+      "Outdoor Seating"
+    ],
+    "accessible": false,
+    "rating": 4.8,
+    "image": "/images/venues/rooftop-lounge.jpg",
+    "description": "A welcoming coworking space in Tel Aviv, suitable for focused work and collaboration."
+  },
+  {
+    "id": 9,
+    "name": "Campus Study",
+    "city": "Emek Hefer",
+    "type": "Study Room",
+    "capacity": 30,
+    "pricePerHour": 90,
+    "amenities": [
+      "WiFi",
+      "Projector",
+      "Air Conditioning"
+    ],
+    "accessible": true,
+    "rating": 4.4,
+    "image": "/images/venues/campus-study.jpg",
+    "description": "A welcoming study room in Emek Hefer, suitable for focused work and collaboration."
+  },
+  {
+    "id": 10,
+    "name": "Maker Space",
+    "city": "Jerusalem",
+    "type": "Coworking Space",
+    "capacity": 10,
+    "pricePerHour": 130,
+    "amenities": [
+      "WiFi",
+      "Power Outlets",
+      "Whiteboard"
+    ],
+    "accessible": true,
+    "rating": 4.7,
+    "image": "/images/venues/maker-space.jpg",
+    "description": "A welcoming coworking space in Jerusalem, suitable for focused work and collaboration."
   }
 ]

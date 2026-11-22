@@ -1,0 +1,14 @@
+.venue-card{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.venue-details{
+    border: 1px solid black;
+}
+
+.venue-image{
+    width: 200px;
+    height: 200px;
+}
