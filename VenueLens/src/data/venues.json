@@ -1,0 +1,36 @@
+
+[
+  {
+    "id": 1,
+    "name": "Focus Room",
+    "city": "Tel Aviv",
+    "type": "Meeting Room",
+    "capacity": 6,
+    "pricePerHour": 80,
+    "amenities": ["WiFi", "Projector", "Whiteboard"],
+    "accessible": true,
+    "image": "/images/venues/focus-room.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Study Hub",
+    "city": "Netanya",
+    "type": "Study Room",
+    "capacity": 12,
+    "pricePerHour": 120,
+    "amenities": ["WiFi", "Whiteboard", "Air Conditioning"],
+    "accessible": false,
+    "image": "/images/venues/study-hub.jpg"
+  },
+  {
+    "id": 3,
+    "name": "WorkSpace Studio",
+    "city": "Herzliya",
+    "type": "Coworking Space",
+    "capacity": 20,
+    "pricePerHour": 150,
+    "amenities": ["WiFi", "Coffee", "Parking", "Projector"],
+    "accessible": true,
+    "image": "/images/venues/workspace-studio.jpg"
+  }
+]
