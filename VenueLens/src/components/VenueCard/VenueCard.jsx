@@ -7,7 +7,7 @@ export function VenueCard(){
                 <div key={venue.id} className="venue-details">
                     <h2>{venue.name}</h2>
                     <p>{venue.city}</p>
-                    <p>Type: {venue.type}</p>
+                    <p>{venue.type}</p>
                     <p>Description: {venue.description}</p>
                     <div className='amenities'>
                         Amenities:
@@ -17,7 +17,7 @@ export function VenueCard(){
                     </div>
                     <p>Capacity: {venue.capacity} People</p>
                     <p>Price (Per Hour): {venue.pricePerHour}</p>
-                    <p>Accessible: {venue.accessible}</p>
+                    <p>Accessible: {venue.accessible ? "Accessible" : "Not Accessible"}</p>
                     <p>Rating: {venue.rating}</p>
                     <img src={venue.image} className='venue-image'/>
 

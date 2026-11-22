@@ -1,14 +1,36 @@
-.venue-card{
-    display: flex;
-    justify-content: center;
-    align-items: center;
+.venue-card {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 60px;
 }
 
-.venue-details{
-    border: 1px solid black;
+.venue-details {
+  border: 1px solid black;
+  border-radius: 5px;
 }
 
-.venue-image{
-    width: 200px;
-    height: 200px;
+.venue-image {
+  width: 200px;
+  height: 200px;
+}
+
+
+
+@media (max-width: 1200px) {
+  .venues-card {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .venues-card {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .venues-grid {
+    grid-template-columns: 1fr;
+  }
 }
