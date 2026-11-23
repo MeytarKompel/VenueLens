@@ -10,7 +10,7 @@ export function VenueCard(){
                     <p>{venue.type}</p>
                     <p>Description: {venue.description}</p>
                     <div className='amenities'>
-                        Amenities:
+                        Amenities: 
                         {venue.amenities.map((amenity) => (
                         <span key={amenity}>{amenity} </span>
                     ))}
