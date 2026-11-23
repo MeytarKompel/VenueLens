@@ -3,7 +3,7 @@ import venues from "../../data/venues.json";
 import { Header } from "../../components/Header/Header";
 import "./VenuePage.css";
 
-export function VenuePage({ addToFavs }) {
+export function VenuePage({ addToFavorites }) {
   const navigate = useNavigate();
   const backButton = () => {
     console.log("click");
@@ -43,7 +43,7 @@ export function VenuePage({ addToFavs }) {
         </div>
         <div>Rating: {venue.rating} ⭐️</div>
         <img src={venue.image} className="venue-image-page" />
-        <button className="add-to-favorites-page" onClick={() =>addToFavs(venue.id)}>❤️</button>
+        <button className="add-to-favorites-page" onClick={() =>addToFavorites(venue.id)}>❤️</button>
       </div>
     </>
   );

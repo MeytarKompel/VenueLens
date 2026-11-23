@@ -2,7 +2,7 @@ import { Link } from "react-router";
 import venues from "../../data/venues.json";
 import "./VenueCard.css";
 
-export function VenueCard({ addToFavs }) {
+export function VenueCard({ addToFavorites }) {
   return (
     <div className="venue-card">
       {venues.map((venue) => (
@@ -31,7 +31,7 @@ export function VenueCard({ addToFavs }) {
             className="add-to-favorites"
             onClick={() => {
               console.log("Favorite clicked:", venue.id);
-              addToFavs(venue.id);
+              addToFavorites(venue.id);
             }}
           >
             ❤️
