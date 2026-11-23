@@ -1,0 +1,25 @@
+.backBtn{
+    margin: 40px;
+}
+
+.venue-page{
+    margin-top: 100px;
+    text-align: center;
+    display: grid;
+}
+
+
+
+.venue-image-page{
+    height: 500px;
+    width: 500px;
+}
+
+.add-to-favorites-page{
+    font-size: xx-large;
+    background-color: transparent;
+    border: 0px;
+}
+
+
+

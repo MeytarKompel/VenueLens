@@ -23,13 +23,13 @@ export function VenueCard(){
                     <div className='amenities'>
                         Amenities: 
                         {venue.amenities.map((amenity) => (
-                        <span key={amenity}>{amenity} </span>
+                        <span key= {amenity}>{amenity} </span>
                     ))}
                     </div>
                     <div>Capacity: {venue.capacity} People</div>
                     <div>Price (Per Hour): {venue.pricePerHour}</div>
                     <div>Accessible: {venue.accessible ? "Accessible" : "Not Accessible"}</div>
-                    <div>Rating: {venue.rating}</div>
+                    <div>Rating: {venue.rating} ⭐️</div>
                     <img src={venue.image} className='venue-image'/>
                     <button className='add-to-favorites'>❤️</button>
 

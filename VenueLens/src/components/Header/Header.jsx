@@ -1,3 +1,4 @@
+import { Link } from 'react-router';
 import './Header.css'
 
 export function Header() {
@@ -5,7 +6,7 @@ export function Header() {
     <div className="header">
       <div className="left-section">VenueLens</div>
       <div className="right-section">
-      <div className="favorites">Favorites</div>
+      <Link to={"/favorites"} className="favorites">Favorites</Link>
       </div>
     </div>
   );
