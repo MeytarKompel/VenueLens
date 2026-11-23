@@ -10,13 +10,15 @@
   border-radius: 5px;
   text-align: center;
 }
+.venue-link {
+  text-decoration: none;
+  color: inherit;
+}
 
 .venue-image {
   width: 200px;
   height: 200px;
 }
-
-
 
 @media (max-width: 1200px) {
   .venues-card {

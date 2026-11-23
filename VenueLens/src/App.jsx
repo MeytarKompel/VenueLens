@@ -5,11 +5,14 @@ import { VenuePage } from "./pages/VenuePage/VenuePage";
 import { FavoritesPage } from "./pages/FavoritesPage/FavoritesPage";
 
 function App() {
+  const addToFavs = (id) => {
+    console.log(`id: ${id} added to favs :)`);
+  };
   return (
     <Routes>
-      <Route path="/" element={<HomePage/>}/>
-      <Route path="/venue/:id" element={<VenuePage/>}/>
-      <Route path="/favorites" element={<FavoritesPage/>} />
+      <Route path="/" element={<HomePage addToFavs={addToFavs}/>} />
+      <Route path="/venue/:id" element={<VenuePage addToFavs={addToFavs}/>} />
+      <Route path="/favorites" element={<FavoritesPage />} />
     </Routes>
   );
 }

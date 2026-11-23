@@ -1,12 +1,12 @@
 import { Header } from "../../components/Header/Header";
 import { VenueCard } from "../../components/VenueCard/VenueCard";
 
-export function HomePage() {
+export function HomePage({ addToFavs }) {
   return (
     <>
       <Header />
       <div className="main-section">
-        <VenueCard />
+        <VenueCard addToFavs= { addToFavs }/>
       </div>
     </>
   );
