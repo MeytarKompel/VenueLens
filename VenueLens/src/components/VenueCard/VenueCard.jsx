@@ -1,25 +1,37 @@
+import { useNavigate } from 'react-router';
 import venues from '../../data/venues.json';
 import './VenueCard.css'
+
+
+
 export function VenueCard(){
+
+    const navigate = useNavigate();
+    const venuePageNav = (id) => {
+        navigate(`/venue/${id}`)
+    }
+
+
     return (
         <div className="venue-card">
             {venues.map((venue) =>(
-                <div key={venue.id} className="venue-details">
-                    <h2>{venue.name}</h2>
-                    <p>{venue.city}</p>
-                    <p>{venue.type}</p>
-                    <p>Description: {venue.description}</p>
+                <div key={venue.id} className="venue-details" onClick={() =>{venuePageNav(venue.id)}}>
+                    <div>{venue.name}</div>
+                    <div>{venue.city}</div>
+                    <div>{venue.type}</div>
+                    <div>Description: {venue.description}</div>
                     <div className='amenities'>
                         Amenities: 
                         {venue.amenities.map((amenity) => (
                         <span key={amenity}>{amenity} </span>
                     ))}
                     </div>
-                    <p>Capacity: {venue.capacity} People</p>
-                    <p>Price (Per Hour): {venue.pricePerHour}</p>
-                    <p>Accessible: {venue.accessible ? "Accessible" : "Not Accessible"}</p>
-                    <p>Rating: {venue.rating}</p>
+                    <div>Capacity: {venue.capacity} People</div>
+                    <div>Price (Per Hour): {venue.pricePerHour}</div>
+                    <div>Accessible: {venue.accessible ? "Accessible" : "Not Accessible"}</div>
+                    <div>Rating: {venue.rating}</div>
                     <img src={venue.image} className='venue-image'/>
+                    <button className='add-to-favorites'>❤️</button>
 
 
 
