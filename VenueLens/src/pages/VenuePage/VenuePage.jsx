@@ -1,14 +1,10 @@
-import { useParams, useNavigate } from "react-router";
+import { useParams } from "react-router";
 import venues from "../../data/venues.json";
 import { Header } from "../../components/Header/Header";
 import "./VenuePage.css";
 
-export function VenuePage({ addToFavorites }) {
-  const navigate = useNavigate();
-  const backButton = () => {
-    console.log("click");
-    navigate("/");
-  };
+export function VenuePage({ addToFavorites, backButton }) {
+
 
 
   const { id } = useParams();
