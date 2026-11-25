@@ -1,6 +1,7 @@
 import venues from "../../data/venues.json";
 import { Link } from "react-router";
 import Card from "@mui/material/Card";
+import Button from "@mui/material/Button";
 export function FavoritesPage({ favorites, toggleFavorites, backButton }) {
   const favoritesVenues = venues.filter((venue) =>
     favorites.includes(venue.id),
@@ -8,11 +9,11 @@ export function FavoritesPage({ favorites, toggleFavorites, backButton }) {
 
   return (
     <>
-      <button onClick={backButton} className="backBtn">
+      <Button variant="contained" onClick={backButton} className="backBtn">
         Back
-      </button>
+      </Button>
       <div className="venue-card">
-        {favoritesVenues.length === 0 && <p>No favorite venues yet.</p>}
+        {favoritesVenues.length === 0 && <p className="noFavoritesText">No favorite venues yet.</p>}
         {favoritesVenues.map((venue) => (
           <Card key={venue.id} className="venue-details" sx={{ maxWidth: 345 }}>
             <Link to={`/venue/${venue.id}`} className="venue-link">

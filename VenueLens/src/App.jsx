@@ -8,6 +8,7 @@ import { useNavigate } from "react-router";
 import { ToastContainer, toast, Bounce } from "react-toastify";
 import { PageNotFound } from "./pages/PageNotFound/PageNotFound";
 
+
 function App() {
   const [favorites, setFavorites] = useState([]);
 

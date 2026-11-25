@@ -19,7 +19,7 @@ export function VenueCard({ favorites, toggleFavorites }) {
               ))}
             </div>
             <div>Capacity: {venue.capacity} People</div>
-            <div>Price (Per Hour): {venue.pricePerHour}</div>
+            <div>Price (Per Hour): {venue.pricePerHour}₪</div>
             <div>
               Accessible: {venue.accessible ? "Accessible" : "Not Accessible"}
             </div>

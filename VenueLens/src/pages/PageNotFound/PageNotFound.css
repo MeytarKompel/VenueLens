@@ -1,0 +1,10 @@
+.pageNotFoundMessage{
+    margin-top: 50vh;
+    text-align: center;
+}
+
+.backFromPNF{
+    margin-top: 10px;
+    margin-left: 15px;
+    text-align: center;
+}
