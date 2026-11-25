@@ -2,7 +2,7 @@ import { Link } from "react-router";
 import venues from "../../data/venues.json";
 import "./VenueCard.css";
 
-export function VenueCard({ addToFavorites }) {
+export function VenueCard({ favorites, toggleFavorites }) {
   return (
     <div className="venue-card">
       {venues.map((venue) => (
@@ -28,14 +28,18 @@ export function VenueCard({ addToFavorites }) {
           </Link>
           <button
             type="button"
-            className="add-to-favorites"
-            onClick={() => {
-              console.log("Favorite clicked:", venue.id);
-              addToFavorites(venue.id);
-            }}
+            className={`add-to-favorites ${
+              favorites.includes(venue.id) ? "is-favorite" : ""
+            }`}
+            onClick={() => toggleFavorites(venue.id)}
+            aria-label={
+              favorites.includes(venue.id)
+                ? "Remove from favorites"
+                : "Add to favorites"
+            }
           >
-            ❤️
-          </button>
+            {favorites.includes(venue.id) ? "❤️" : "♡"}
+          </button>{" "}
         </div>
       ))}
     </div>

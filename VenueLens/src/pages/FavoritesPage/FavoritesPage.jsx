@@ -1,6 +1,7 @@
 import venues from "../../data/venues.json";
 import { Link } from "react-router";
-export function FavoritesPage({ favorites, backButton }) {
+import Card from "@mui/material/Card";
+export function FavoritesPage({ favorites, toggleFavorites, backButton }) {
   const favoritesVenues = venues.filter((venue) =>
     favorites.includes(venue.id),
   );
@@ -11,8 +12,9 @@ export function FavoritesPage({ favorites, backButton }) {
         Back
       </button>
       <div className="venue-card">
+        {favoritesVenues.length === 0 && <p>No favorite venues yet.</p>}
         {favoritesVenues.map((venue) => (
-          <div key={venue.id} className="venue-details">
+          <Card key={venue.id} className="venue-details" sx={{ maxWidth: 345 }}>
             <Link to={`/venue/${venue.id}`} className="venue-link">
               <div>{venue.name}</div>
               <div>{venue.city}</div>
@@ -32,7 +34,14 @@ export function FavoritesPage({ favorites, backButton }) {
               <div>Rating: {venue.rating} ⭐️</div>
               <img src={venue.image} className="venue-image" />
             </Link>
-          </div>
+            <button
+              type="button"
+              className="add-to-favorites is-favorite"
+              onClick={() => toggleFavorites(venue.id)}
+            >
+              ❤️
+            </button>
+          </Card>
         ))}
       </div>
     </>

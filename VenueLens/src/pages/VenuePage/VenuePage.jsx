@@ -3,10 +3,7 @@ import venues from "../../data/venues.json";
 import { Header } from "../../components/Header/Header";
 import "./VenuePage.css";
 
-export function VenuePage({ addToFavorites, backButton }) {
-
-
-
+export function VenuePage({ favorites, toggleFavorites, backButton }) {
   const { id } = useParams();
 
   const venue = venues.find((venue) => String(venue.id) === id);
@@ -39,7 +36,15 @@ export function VenuePage({ addToFavorites, backButton }) {
         </div>
         <div>Rating: {venue.rating} ⭐️</div>
         <img src={venue.image} className="venue-image-page" />
-        <button className="add-to-favorites-page" onClick={() =>addToFavorites(venue.id)}>❤️</button>
+        <button
+          type="button"
+          className={`add-to-favorites-page ${
+            favorites.includes(venue.id) ? "is-favorite" : ""
+          }`}
+          onClick={() => toggleFavorites(venue.id)}
+        >
+          {favorites.includes(venue.id) ? "❤️" : "♡"}
+        </button>{" "}
       </div>
     </>
   );

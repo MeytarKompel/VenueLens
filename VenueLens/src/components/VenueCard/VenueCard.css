@@ -33,6 +33,20 @@
   height: 200px;
 }
 
+.add-to-favorites {
+  font-size: 24px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.add-to-favorites:hover {
+  transform: scale(1.15);
+}
+
+.add-to-favorites.is-favorite {
+  color: #e63946;
+}
+
 @media (max-width: 1200px) {
   .venues-card {
     grid-template-columns: repeat(3, minmax(0, 1fr));
