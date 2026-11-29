@@ -6,7 +6,7 @@ export function Header() {
     <div className="header">
       <Link to={"/"} className="left-section">VenueLens</Link>
       <div className="right-section">
-      <Link to={"/favorites"} className="favorites">Favorites</Link>
+      <Link to={"/favorites"} className="favorites">♡ Favorites</Link>
       </div>
     </div>
   );
