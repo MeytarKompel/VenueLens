@@ -60,15 +60,15 @@
   display: flex;
   align-items: center;
   gap: 5px;
-  font-size: 13px;
-  color: #6b7280;
+  font-size: 20px;
+  color: black;
 }
 
 .venue-rating-page {
   display: flex;
   align-items: center;
   flex-shrink: 0;
-  font-size: 13px;
+  font-size: 20px;
   font-weight: 600;
   white-space: nowrap;
 }
@@ -80,6 +80,14 @@
   gap: 10px;
   min-width: 0;
 }
+.venue-cap-page {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  min-width: 0;
+  font-size: 20px;
+  color: black;
+}
 
 .description-section {
   margin-bottom: 10px;
@@ -87,18 +95,29 @@
 }
 .amenities .amenities-title {
   margin-bottom: 15px;
-  margin-top: 10px;
+  margin-top: 30px;
 }
 
 .single-amenity {
-  border: 1px solid black;
+  border: 1px solid lightgreen;
   padding: 5px;
   margin: 2px;
   border-radius: 5px;
+  background-color: lightgreen;
 }
 
-.accessible-section{
-    margin-top: 20px;
+.accessible-section {
+  margin-top: 30px;
+}
+
+.accessible-section .is-accessible {
+  color: green;
+  font-weight: 600;
+}
+
+.accessible-section .not-accessible {
+  color: black;
+  font-weight: 600;
 }
 
 @media (max-width: 900px) {

@@ -46,7 +46,7 @@ export function VenuePage({ favorites, toggleFavorites, backButton }) {
             </div>
             <div className="venue-rating-page">⭐ {venue.rating}</div>
             <div className="venue-row-page">
-              <div className="venue-cap">
+              <div className="venue-cap-page">
                 <img
                   src="/images/icons/people.png"
                   className="people-icon-image"
@@ -68,13 +68,19 @@ export function VenuePage({ favorites, toggleFavorites, backButton }) {
                 <h2 className="amenities-title">Amenities</h2>
                 {venue.amenities.map((amenity) => (
                   <span key={amenity} className="single-amenity">
-                    {" "}
-                    {amenity}{" "}
+                    {amenity}
                   </span>
                 ))}
               </div>
               <div className="accessible-section">
-                Accessible: {venue.accessible ? "Accessible" : "Not Accessible"}
+                Accessible:{" "}
+                <span
+                  className={
+                    venue.accessible ? "is-accessible" : "not-accessible"
+                  }
+                >
+                  {venue.accessible ? "Accessible" : "Not Accessible"}
+                </span>
               </div>
             </div>
 
