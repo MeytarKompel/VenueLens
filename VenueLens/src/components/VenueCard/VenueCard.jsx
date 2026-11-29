@@ -1,8 +1,7 @@
 import { Link } from "react-router";
-import venues from "../../data/venues.json";
 import "./VenueCard.css";
 
-export function VenueCard({ favorites, toggleFavorites }) {
+export function VenueCard({ venues, favorites, toggleFavorites }) {
   return (
     <div className="venue-card">
       {venues.map((venue) => (

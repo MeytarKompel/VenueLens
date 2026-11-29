@@ -1,6 +1,62 @@
-.details-line {
-  margin-top: 100px;
-  border: 1px solid black;
+.home-page {
+  max-width: 1600px;
+  margin: 80px auto 0;
+  padding: 0 20px;
+}
+
+.venues-toolbar {
   display: flex;
+  justify-content: space-between;
   align-items: center;
+  gap: 24px;
+  padding: 0 20px;
+}
+
+.venues-count h2 {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.venues-count p {
+  margin: 6px 0 0;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.city-filter {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.city-filter label {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.city-filter select {
+  min-width: 200px;
+  padding: 10px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  background: white;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.city-filter select:focus {
+  outline: 2px solid #2563eb;
+  outline-offset: 2px;
+}
+
+@media (max-width: 600px) {
+  .venues-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .city-filter select {
+    width: 100%;
+  }
 }
