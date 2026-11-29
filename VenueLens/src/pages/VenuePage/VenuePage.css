@@ -56,6 +56,51 @@
   cursor: pointer;
 }
 
+.venue-location-page {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.venue-rating-page {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.venue-row-page {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.description-section {
+  margin-bottom: 10px;
+  margin-top: 10px;
+}
+.amenities .amenities-title {
+  margin-bottom: 15px;
+  margin-top: 10px;
+}
+
+.single-amenity {
+  border: 1px solid black;
+  padding: 5px;
+  margin: 2px;
+  border-radius: 5px;
+}
+
+.accessible-section{
+    margin-top: 20px;
+}
+
 @media (max-width: 900px) {
   .venue-content {
     flex-direction: column;

@@ -2,7 +2,7 @@ import { useParams } from "react-router";
 import venues from "../../data/venues.json";
 import { Header } from "../../components/Header/Header";
 import "./VenuePage.css";
-import Button from '@mui/material/Button';
+import Button from "@mui/material/Button";
 
 export function VenuePage({ favorites, toggleFavorites, backButton }) {
   const { id } = useParams();
@@ -19,8 +19,9 @@ export function VenuePage({ favorites, toggleFavorites, backButton }) {
     <>
       <Header />
 
-     <Button variant="contained" className="backBtn" onClick={backButton}>Back</Button>
-
+      <Button variant="contained" className="backBtn" onClick={backButton}>
+        Back
+      </Button>
 
       <div className="venue-page">
         <div className="venue-content">
@@ -35,26 +36,47 @@ export function VenuePage({ favorites, toggleFavorites, backButton }) {
           <div className="venue-info">
             <h1>{venue.name}</h1>
 
-            <div>{venue.city}</div>
-            <div>{venue.type}</div>
-
-            <div>Description: {venue.description}</div>
-
-            <div className="amenities">
-              Amenities:
-              {venue.amenities.map((amenity) => (
-                <span key={amenity}> {amenity} </span>
-              ))}
+            <div className="venue-location-page">
+              <img
+                src="/images/icons/location.png"
+                className="location-icon-image"
+                alt=""
+              />
+              {venue.city}
             </div>
-
-            <div>Capacity: {venue.capacity} People</div>
-            <div>Price (Per Hour): {venue.pricePerHour}₪</div>
-
+            <div className="venue-rating-page">⭐ {venue.rating}</div>
+            <div className="venue-row-page">
+              <div className="venue-cap">
+                <img
+                  src="/images/icons/people.png"
+                  className="people-icon-image"
+                  alt=""
+                />
+                Up to {venue.capacity} people
+              </div>
+              <div className="venue-price-page">
+                Price: ₪{venue.pricePerHour} / hour
+              </div>
+            </div>
             <div>
-              Accessible: {venue.accessible ? "Accessible" : "Not Accessible"}
+              <div>{venue.type}</div>
+              <div className="description-section">
+                <h2>Description</h2>
+                {venue.description}
+              </div>
+              <div className="amenities">
+                <h2 className="amenities-title">Amenities</h2>
+                {venue.amenities.map((amenity) => (
+                  <span key={amenity} className="single-amenity">
+                    {" "}
+                    {amenity}{" "}
+                  </span>
+                ))}
+              </div>
+              <div className="accessible-section">
+                Accessible: {venue.accessible ? "Accessible" : "Not Accessible"}
+              </div>
             </div>
-
-            <div>Rating: {venue.rating} ⭐️</div>
 
             <button
               type="button"
