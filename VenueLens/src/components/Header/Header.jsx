@@ -4,7 +4,7 @@ import './Header.css'
 export function Header() {
   return (
     <div className="header">
-      <div className="left-section">VenueLens</div>
+      <Link to={"/"} className="left-section">VenueLens</Link>
       <div className="right-section">
       <Link to={"/favorites"} className="favorites">Favorites</Link>
       </div>

@@ -2,6 +2,7 @@ import venues from "../../data/venues.json";
 import { Link } from "react-router";
 import Card from "@mui/material/Card";
 import Button from "@mui/material/Button";
+import { Header } from "../../components/Header/Header";
 export function FavoritesPage({ favorites, toggleFavorites, backButton }) {
   const favoritesVenues = venues.filter((venue) =>
     favorites.includes(venue.id),
@@ -9,6 +10,7 @@ export function FavoritesPage({ favorites, toggleFavorites, backButton }) {
 
   return (
     <>
+    <Header />
       <Button variant="contained" onClick={backButton} className="backBtn">
         Back
       </Button>
