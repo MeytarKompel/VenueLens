@@ -99,11 +99,11 @@
 }
 
 .single-amenity {
-  border: 1px solid lightgreen;
+  border: 1px solid white;
   padding: 5px;
   margin: 2px;
   border-radius: 5px;
-  background-color: lightgreen;
+  background-color: transparent;
 }
 
 .accessible-section {
