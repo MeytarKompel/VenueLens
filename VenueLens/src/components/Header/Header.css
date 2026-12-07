@@ -48,6 +48,13 @@
     text-decoration: none;
 }
 
+.left-section img{
+    color: black;
+    text-decoration: none;
+    height: 20px;
+    width: 20px;
+}
+
 .left-section:visited{
     color: black;
     text-decoration: none;
