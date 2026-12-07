@@ -1,6 +1,5 @@
 import { useParams } from "react-router";
 import venues from "../../data/venues.json";
-import { Header } from "../../components/Header/Header";
 import { BackButton } from "../../components/BackButton/BackButton";
 import "./VenuePage.css";
 
@@ -17,7 +16,6 @@ export function VenuePage({ favorites, toggleFavorites, backButton }) {
 
   return (
     <>
-      <Header />
       <BackButton onClick={backButton} className="backBtn" />{" "}
       <div className="venue-page">
         <div className="venue-content">

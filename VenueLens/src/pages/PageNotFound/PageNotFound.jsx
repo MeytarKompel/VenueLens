@@ -1,11 +1,9 @@
-import { Header } from "../../components/Header/Header";
 import { BackButton } from "../../components/BackButton/BackButton";
 import "../PageNotFound/PageNotFound.css";
 
 export function PageNotFound({ backButton }) {
   return (
     <>
-      <Header />
       <div className="pageNotFoundSection">
         <div className="pageNotFoundMessage">
           <img

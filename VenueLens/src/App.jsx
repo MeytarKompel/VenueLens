@@ -7,7 +7,8 @@ import { useState } from "react";
 import { useNavigate } from "react-router";
 import { ToastContainer, toast, Bounce } from "react-toastify";
 import { PageNotFound } from "./pages/PageNotFound/PageNotFound";
-
+import { Footer } from "./components/Footer/Footer";
+import { Header } from "./components/Header/Header";
 
 function App() {
   const [favorites, setFavorites] = useState([]);
@@ -32,37 +33,49 @@ function App() {
     navigate("/");
   };
   return (
-    <>
-      <Routes>
-        <Route
-          path="/"
-          element={
-            <HomePage favorites={favorites} toggleFavorites={toggleFavorites} />
-          }
-        />
-        <Route
-          path="/venue/:id"
-          element={
-            <VenuePage
-              favorites={favorites}
-              toggleFavorites={toggleFavorites}
-              backButton={backButton}
-            />
-          }
-        />
-        <Route
-          path="/favorites"
-          element={
-            <FavoritesPage
-              favorites={favorites}
-              toggleFavorites={toggleFavorites}
-              backButton={backButton}
-            />
-          }
-        />
+    <div className="app-layout">
+      <Header />
 
-        <Route path="/*" element={<PageNotFound backButton={backButton} />} />
-      </Routes>
+      <main className="app-content">
+        <Routes>
+          <Route
+            path="/"
+            element={
+              <HomePage
+                favorites={favorites}
+                toggleFavorites={toggleFavorites}
+              />
+            }
+          />
+
+          <Route
+            path="/venue/:id"
+            element={
+              <VenuePage
+                favorites={favorites}
+                toggleFavorites={toggleFavorites}
+                backButton={backButton}
+              />
+            }
+          />
+
+          <Route
+            path="/favorites"
+            element={
+              <FavoritesPage
+                favorites={favorites}
+                toggleFavorites={toggleFavorites}
+                backButton={backButton}
+              />
+            }
+          />
+
+          <Route path="/*" element={<PageNotFound backButton={backButton} />} />
+        </Routes>
+      </main>
+
+      <Footer />
+
       <ToastContainer
         position="top-center"
         autoClose={5000}
@@ -76,7 +89,7 @@ function App() {
         theme="colored"
         transition={Bounce}
       />
-    </>
+    </div>
   );
 }
 

@@ -1,6 +1,5 @@
 import venues from "../../data/venues.json";
 import { Link } from "react-router";
-import { Header } from "../../components/Header/Header";
 import { BackButton } from "../../components/BackButton/BackButton";
 import "../FavoritesPage/FavoritesPage.css";
 
@@ -11,7 +10,6 @@ export function FavoritesPage({ favorites, toggleFavorites, backButton }) {
 
   return (
     <>
-      <Header />
       <BackButton variant="contained" onClick={backButton} className="backBtn">
         Back
       </BackButton>

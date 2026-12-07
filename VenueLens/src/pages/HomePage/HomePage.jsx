@@ -1,6 +1,5 @@
 import { useState } from "react";
 import venues from "../../data/venues.json";
-import { Header } from "../../components/Header/Header";
 import { VenueCard } from "../../components/VenueCard/VenueCard";
 import "./HomePage.css";
 
@@ -17,7 +16,6 @@ export function HomePage({ favorites, toggleFavorites }) {
 
   return (
     <>
-      <Header />
 
       <div className="home-page">
         <div className="venues-toolbar">
