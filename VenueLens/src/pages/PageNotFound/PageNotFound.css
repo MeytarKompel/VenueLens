@@ -1,10 +1,18 @@
-.pageNotFoundMessage{
-    margin-top: 50vh;
-    text-align: center;
+.pageNotFoundMessage {
+  text-align: center;
+  font-size: 1.5rem;
+  margin-top: 10px;
+}
+.backFromPNF {
+  margin-top: 10px;
+  margin-left: 15px;
+  text-align: center;
 }
 
-.backFromPNF{
-    margin-top: 10px;
-    margin-left: 15px;
-    text-align: center;
+.pageNotFoundImage {
+  display: block;
+  margin: 0 auto;
+  height: auto;
+  max-width: 100%;
+  margin-top: 25vh;
 }

@@ -1,7 +1,7 @@
 import venues from "../../data/venues.json";
 import { Link } from "react-router";
-import Button from "@mui/material/Button";
 import { Header } from "../../components/Header/Header";
+import { BackButton } from "../../components/BackButton/BackButton";
 import "../FavoritesPage/FavoritesPage.css";
 
 export function FavoritesPage({ favorites, toggleFavorites, backButton }) {
@@ -12,9 +12,9 @@ export function FavoritesPage({ favorites, toggleFavorites, backButton }) {
   return (
     <>
       <Header />
-      <Button variant="contained" onClick={backButton} className="backBtn">
+      <BackButton variant="contained" onClick={backButton} className="backBtn">
         Back
-      </Button>
+      </BackButton>
       <div className="venue-card-favorites">
         {favoritesVenues.length === 0 && (
           <p className="noFavoritesText">No favorite venues yet.</p>
